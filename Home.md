@@ -23,5 +23,5 @@
     * Push the branch of the feature or fix your did. (Please branch one feature/fix at a time):  
 ```git push origin YOUR-BRANCH```
 
-5. Submit a Pull request
+5. Submit a Pull request  
     *Go to your forked repo in the browser and switch to the branch you just pushed and create a pull request.
